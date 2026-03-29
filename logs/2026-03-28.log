@@ -1,0 +1,36 @@
+2026-03-28 21:54:20,555 - utils.logger_util - INFO - 准备发起get请求,url:http://47.108.157.13:8090/blog/getList
+2026-03-28 21:54:20,555 - utils.logger_util - INFO - 接口信息:{}
+2026-03-28 21:54:20,603 - utils.logger_util - INFO - 接口响应状态码:401
+2026-03-28 21:54:20,604 - utils.logger_util - INFO - 接口相应内容:
+2026-03-28 21:54:20,608 - utils.logger_util - INFO - 准备发起get请求,url:http://47.108.157.13:8090/blog/getList
+2026-03-28 21:54:20,608 - utils.logger_util - INFO - 接口信息:{'headers': {'user_token_header': 'eyJhbGciOiJIUzI1NiJ9.eyJpZCI6NCwidXNlck5hbWUiOiJsaXNpIiwiZXhwIjoxNzc0NTIzNzU2fQ._qblMvvmV3uYjSwYlZ4HSTGiYxWXoQifLpO6LFdUses'}}
+2026-03-28 21:54:20,650 - utils.logger_util - INFO - 接口响应状态码:401
+2026-03-28 21:54:20,651 - utils.logger_util - INFO - 接口相应内容:
+2026-03-28 21:54:20,817 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:20,817 - utils.logger_util - INFO - 接口信息:{'data': {'username': 'zhangsan1', 'password': '1234561'}}
+2026-03-28 21:54:21,878 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:21,879 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
+2026-03-28 21:54:21,889 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:21,890 - utils.logger_util - INFO - 接口信息:{'data': {'username': 'zhangsan1', 'password': '123456'}}
+2026-03-28 21:54:22,936 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:22,938 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
+2026-03-28 21:54:22,946 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:22,947 - utils.logger_util - INFO - 接口信息:{'data': {'username': 'zhangsan', 'password': '1234561'}}
+2026-03-28 21:54:24,011 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:24,012 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
+2026-03-28 21:54:24,020 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:24,020 - utils.logger_util - INFO - 接口信息:{'data': {'username': 'denglu', 'password': '1234561'}}
+2026-03-28 21:54:25,068 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:25,069 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
+2026-03-28 21:54:25,080 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:25,080 - utils.logger_util - INFO - 接口信息:{'data': {'username': ' ', 'password': ' '}}
+2026-03-28 21:54:26,131 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:26,132 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
+2026-03-28 21:54:26,144 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:26,145 - utils.logger_util - INFO - 接口信息:{'data': {'username': 'zhangsan', 'password': '123456'}}
+2026-03-28 21:54:27,194 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:27,194 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
+2026-03-28 21:54:27,205 - utils.logger_util - INFO - 准备发起post请求,url:http://47.108.157.13:8090/user/login
+2026-03-28 21:54:27,205 - utils.logger_util - INFO - 接口信息:{'data': {'username': 'lisi', 'password': '123456'}}
+2026-03-28 21:54:28,255 - utils.logger_util - INFO - 接口响应状态码:200
+2026-03-28 21:54:28,255 - utils.logger_util - INFO - 接口相应内容:{"code":"FAIL","errMsg":"内部错误, 请联系管理员","data":null}
